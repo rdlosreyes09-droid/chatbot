@@ -1,0 +1,27 @@
+{
+  "name": "cognitive-red-tools",
+  "version": "1.0.0",
+  "description": "Node red flows for cognitive computing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "dialogflow": "^0.6.0",
+    "dotenv": "^6.0.0",
+    "express": "^4.16.3",
+    "fs-extra": "^7.0.0",
+    "node-red": "^0.19.2",
+    "node-red-auth-github": "^0.1.0",
+    "node-red-contrib-dialogflow-apiv2": "^1.0.0",
+    "node-red-contrib-discord": "^3.0.0",
+    "request": "^2.88.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": "9"
+  },
+  "author": "Edu Mosqueda (@bbaaxx)",
+  "license": "ISC"
+}
